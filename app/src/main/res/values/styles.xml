@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Theme -->
+    <style name="Theme.MedicineReminder" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6AAEFF</item>
+        <item name="colorPrimaryVariant">#4A90E2</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+    <!-- ================= DAY CHIP NORMAL ================= -->
+    <style name="DayChip">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#333333</item>
+        <item name="android:background">@drawable/day_chip_bg</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+    <!-- ================= DAY CHIP SELECTED ================= -->
+    <style name="DayChipSelected">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:background">@drawable/day_chip_selected</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+</resources>
